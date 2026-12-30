@@ -1,3 +1,4 @@
+
 ## About
 This repository contains simple Python programs for beginners.
 
@@ -12,4 +13,8 @@ This repository contains simple Python programs for beginners.
 
 ## Purpose
 To learn Python basics through practical programs.# Python Basics 
+
+
+# internship-day1
+day 1 task
 
